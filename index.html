@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Letícia Farias Estética</title>
+  <meta name="description" content="Letícia Farias Estética: estética avançada, injetáveis e depilação a laser.">
+  <meta name="theme-color" content="#030d19">
+  <link rel="icon" type="image/svg+xml" href="img/logo-icone.svg">
+  <link rel="preload" href="fontes/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fontes/didact-gothic-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <nav class="container navbar__conteudo" aria-label="Navegação principal">
+      <a class="navbar__marca" id="link-marca" href="#/inicio">
+        <img class="navbar__icone" src="img/logo-icone.svg" alt="">
+        <span>Letícia Farias</span>
+      </a>
+      <button class="navbar__botao-menu" id="botao-menu-mobile" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <ul class="navbar__lista" id="lista-menu-principal">
+        <li class="navbar__item"><a class="navbar__link" href="#/inicio">Início</a></li>
+        <li class="navbar__item navbar__item--submenu" id="item-menu-servicos">
+          <a class="navbar__link" href="#/servicos">Serviços</a>
+          <button class="navbar__submenu-botao" id="botao-submenu-servicos" type="button" aria-label="Mostrar lista de serviços" aria-expanded="false" aria-controls="submenu-servicos">▾</button>
+          <div class="navbar__submenu" id="submenu-servicos"></div>
+        </li>
+        <li class="navbar__item"><a class="navbar__link" href="#/contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Navegação sem recarregar: só o conteúdo desta área troca. Cada .pagina é uma "tela" do site. -->
+  <main id="conteudo-principal" class="conteudo-principal">
+    <div class="pagina" id="pagina-inicio" data-titulo="Início" hidden>
+      <section class="hero" id="hero-inicio">
+        <div class="container">
+          <img class="hero__icone" src="img/logo-icone.svg" alt="">
+          <p class="hero__nome">Letícia Farias</p>
+          <p class="subtitulo hero__subtitulo-marca">Estética &amp; Saúde</p>
+          <h1>Cuidando de dentro, refletindo por fora</h1>
+          <p class="subtitulo">Estética avançada &bull; Injetáveis &bull; Depilação a laser</p>
+        </div>
+      </section>
+
+      <section class="secao" id="secao-apresentacao">
+        <div class="container">
+          <h2>Sua melhor versão começa com o autocuidado!</h2>
+          <p>Mais do que procedimentos estéticos, oferecemos uma experiência de cuidado, saúde e valorização da sua beleza. Cada tratamento é pensado de forma individualizada, respeitando sua essência, suas necessidades e seus objetivos.</p>
+          <p>Permita-se investir em você, na sua autoestima e no seu bem-estar.</p>
+        </div>
+      </section>
+
+      <section class="secao secao--alternada" id="secao-categorias">
+        <div class="container">
+          <h2>Nossos serviços</h2>
+          <!-- Os cartões são montados pelo JS a partir de dados/servicos.json -->
+          <div class="grade-cartoes" id="grade-categorias"></div>
+        </div>
+      </section>
+
+      <section class="chamada-contato">
+        <div class="container">
+          <h2>Agende sua avaliação e descubra o tratamento ideal para você!</h2>
+          <a class="botao" href="#/contato">Entre em contato</a>
+        </div>
+      </section>
+    </div>
+
+    <div class="pagina" id="pagina-servicos" data-titulo="Serviços" hidden>
+      <!-- Lista, textos e sugestões são montados pelo JS a partir de dados/servicos.json -->
+      <section class="seletor-faixa" id="faixa-seletor-servico">
+        <div class="container seletor">
+          <label for="seletor-servico">Escolha um serviço</label>
+          <select id="seletor-servico">
+            <option value="">Selecione um serviço</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="hero hero--dividido" id="hero-servicos">
+        <div class="container">
+          <div class="hero__texto">
+            <h1 id="titulo-servicos">Nossos serviços</h1>
+            <p id="subtitulo-servicos">Escolha um tratamento na lista acima para conhecer os detalhes e agendar a sua avaliação.</p>
+          </div>
+          <div class="hero__detalhe">
+            <article class="servico-detalhe" id="detalhe-servico" aria-live="polite">
+              <p class="servico-detalhe__vazio">Carregando serviços…</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="secao secao--alternada secao--sugestoes" id="secao-sugestoes" hidden>
+        <div class="container">
+          <h2 class="secao--sugestoes__titulo">Conheça também</h2>
+          <div class="grade-cartoes" id="grade-sugestoes"></div>
+        </div>
+      </section>
+
+      <section class="chamada-contato">
+        <div class="container">
+          <h2>Agende sua avaliação e descubra o tratamento ideal para você!</h2>
+          <a class="botao" href="#/contato">Entre em contato</a>
+        </div>
+      </section>
+    </div>
+
+    <div class="pagina" id="pagina-contato" data-titulo="Contato" hidden>
+      <section class="hero" id="hero-contato">
+        <div class="container">
+          <h1>Entre em contato</h1>
+          <p>Conte um pouco sobre você e o que procura. Retornamos o mais rápido possível para agendar a sua avaliação.</p>
+        </div>
+      </section>
+
+      <section class="secao" id="secao-contato">
+        <div class="container contato-acoes">
+          <a class="botao-contato botao-contato--whatsapp" id="botao-whatsapp" data-link-whatsapp href="https://wa.me/5511983700128" target="_blank" rel="noopener">
+            <svg class="botao-contato__icone" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            <span>Agende pelo WhatsApp</span>
+          </a>
+          <a class="botao-contato botao-contato--instagram" id="botao-instagram" href="https://www.instagram.com/leticia_fariasestetica/" target="_blank" rel="noopener">
+            <svg class="botao-contato__icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>
+            <span>Acompanhe no Instagram</span>
+          </a>
+          <p class="contato-acoes__localizacao" id="endereco-clinica"><span class="subtitulo">Localização</span>Rua João Fernandez Camisa Nova Júnior, 796<br>Jardim São Luís &ndash; São Paulo/SP &ndash; CEP 05844-000</p>
+        </div>
+
+        <div class="container contato-grade">
+          <iframe class="mapa" id="mapa-localizacao" title="Localização no Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Rua%20Jo%C3%A3o%20Fernandez%20Camisa%20Nova%20J%C3%BAnior%2C%20796%2C%20Jardim%20S%C3%A3o%20Lu%C3%ADs%2C%20S%C3%A3o%20Paulo%2C%20SP%2C%2005844-000&amp;output=embed"></iframe>
+
+          <form class="formulario" id="formulario-contato" novalidate>
+            <div class="formulario__campo">
+              <label for="campo-nome">Nome</label>
+              <input type="text" id="campo-nome" name="nome" placeholder="Seu nome completo" autocomplete="name" required>
+            </div>
+            <div class="formulario__campo">
+              <label for="campo-celular">Celular</label>
+              <input type="tel" id="campo-celular" name="celular" placeholder="(11) 98765-4321" inputmode="numeric" autocomplete="tel-national" required>
+              <label class="formulario__checkbox">
+                <input type="checkbox" id="campo-celular-whatsapp" name="celularWhatsapp" checked>
+                <span>Este número também é WhatsApp</span>
+              </label>
+            </div>
+            <div class="formulario__campo">
+              <label for="campo-email">E-mail <span class="formulario__opcional">(opcional)</span></label>
+              <input type="email" id="campo-email" name="email" placeholder="voce@email.com" autocomplete="email">
+            </div>
+            <div class="formulario__campo">
+              <label for="campo-endereco">Endereço</label>
+              <input type="text" id="campo-endereco" name="endereco" placeholder="Rua, número, bairro" autocomplete="street-address" required>
+            </div>
+            <div class="formulario__campo">
+              <label for="campo-servico">Serviço de interesse</label>
+              <!-- As opções são montadas pelo JS a partir de dados/servicos.json -->
+              <select id="campo-servico" name="servico" required>
+                <option value="">Selecione um serviço</option>
+              </select>
+            </div>
+            <div class="formulario__campo">
+              <label class="formulario__checkbox formulario__checkbox--sozinho">
+                <input type="checkbox" id="campo-alergia" name="alergia">
+                <span>Você tem alguma alergia?</span>
+              </label>
+              <p class="formulario__dica">Se sim, conte na observação qual.</p>
+            </div>
+            <div class="formulario__campo">
+              <label for="campo-observacoes">Observações</label>
+              <textarea id="campo-observacoes" name="observacoes" placeholder="Algum detalhe que queira nos contar?"></textarea>
+            </div>
+            <div class="formulario__armadilha" aria-hidden="true">
+              <label for="campo-armadilha">Não preencha este campo</label>
+              <input type="text" id="campo-armadilha" name="website" tabindex="-1" autocomplete="off">
+            </div>
+            <p class="formulario__aviso" id="aviso-privacidade">Seus dados serão usados apenas para retornar o seu contato.</p>
+            <p class="formulario__mensagem formulario__mensagem--erro" id="mensagem-erro-formulario" role="alert" hidden></p>
+            <p class="formulario__mensagem formulario__mensagem--sucesso" id="mensagem-sucesso-formulario" role="status" hidden></p>
+            <button type="submit" class="botao" id="botao-enviar-formulario">Enviar dados</button>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="rodape" id="rodape">
+    <p>&copy; 2026 Letícia Farias Estética. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

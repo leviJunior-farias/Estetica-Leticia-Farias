@@ -1,0 +1,152 @@
+{
+  "categorias": [
+    {
+      "nome": "Facial",
+      "resumo": "Limpeza de pele, botox, preenchimentos, microagulhamento, peeling e mais.",
+      "servicos": [
+        {
+          "id": "limpeza-de-pele",
+          "titulo": "Limpeza de pele",
+          "chamada": "Sua pele merece um novo começo!",
+          "descricao": "Elimine impurezas, cravos e excesso de oleosidade. Conquiste uma pele mais saudável, macia, luminosa e revitalizada.",
+          "lista": []
+        },
+        {
+          "id": "botox-toxina-botulinica",
+          "titulo": "Botox – Toxina botulínica",
+          "chamada": "Rejuvenesça sem perder sua essência!",
+          "descricao": "Suavize rugas e linhas de expressão, prevenindo seu aprofundamento e proporcionando uma aparência mais jovem, leve e descansada, preservando sua naturalidade.",
+          "lista": []
+        },
+        {
+          "id": "preenchimento-labial",
+          "titulo": "Preenchimento labial",
+          "chamada": "Lábios que valorizam ainda mais o seu sorriso!",
+          "descricao": "Realce o volume, a definição, a simetria e o contorno dos lábios, respeitando suas características naturais.",
+          "lista": []
+        },
+        {
+          "id": "preenchimento-de-olheiras",
+          "titulo": "Preenchimento de olheiras",
+          "chamada": "Um olhar mais leve, jovem e descansado!",
+          "descricao": "Auxilia na correção das depressões abaixo dos olhos, suavizando a aparência de cansaço e valorizando o olhar.",
+          "lista": []
+        },
+        {
+          "id": "preenchimento-de-bigode-chines",
+          "titulo": "Preenchimento de bigode chinês",
+          "chamada": "Suavize as marcas do tempo!",
+          "descricao": "Tratamento que auxilia na correção dos sulcos nasolabiais, proporcionando uma aparência mais rejuvenescida e harmoniosa.",
+          "lista": []
+        },
+        {
+          "id": "enzimas-para-papada",
+          "titulo": "Enzimas para papada",
+          "chamada": "Valorize seu perfil e realce seu contorno facial!",
+          "descricao": "Tratamento direcionado à gordura localizada abaixo do queixo, que auxilia na redução da papada e na definição do contorno mandibular.",
+          "lista": []
+        },
+        {
+          "id": "microagulhamento",
+          "titulo": "Microagulhamento",
+          "chamada": "Desperte o poder de renovação da sua pele!",
+          "descricao": "Estimula a produção natural de colágeno, auxiliando na melhora de cicatrizes de acne, poros dilatados, linhas finas e textura da pele.",
+          "lista": []
+        },
+        {
+          "id": "peeling-quimico-para-manchas",
+          "titulo": "Peeling químico para manchas",
+          "chamada": "Uma pele mais uniforme, radiante e renovada!",
+          "descricao": "Estimula a renovação celular, auxiliando no clareamento de manchas e na recuperação da luminosidade natural da pele.",
+          "lista": []
+        },
+        {
+          "id": "jato-de-plasma",
+          "titulo": "Jato de plasma",
+          "chamada": "Renovação e firmeza para sua pele!",
+          "descricao": "Tecnologia que promove a retração e renovação cutânea, auxiliando na melhora da flacidez localizada e de determinadas imperfeições da pele.",
+          "lista": []
+        }
+      ]
+    },
+    {
+      "nome": "Corporal",
+      "resumo": "Hidrolipoclasia, enzimas, carboxiterapia, drenagens, corrente russa e mais.",
+      "servicos": [
+        {
+          "id": "hidrolipoclasia",
+          "titulo": "Hidrolipoclasia",
+          "chamada": "Redefina suas curvas e valorize seu corpo!",
+          "descricao": "Tratamento direcionado à gordura localizada, que auxilia na redução de medidas e na melhora do contorno corporal.",
+          "lista": []
+        },
+        {
+          "id": "enzimas-para-gordura-localizada",
+          "titulo": "Enzimas para gordura localizada",
+          "chamada": "Um cuidado especial para aquelas gordurinhas indesejadas!",
+          "descricao": "Tratamento personalizado com ativos que auxiliam na redução da gordura localizada, favorecendo um contorno corporal mais definido.",
+          "lista": []
+        },
+        {
+          "id": "carboxiterapia",
+          "titulo": "Carboxiterapia",
+          "chamada": "Transforme o cuidado com a sua pele!",
+          "descricao": "Tratamento com gás carbônico medicinal que estimula a circulação local e pode auxiliar na melhora de:",
+          "lista": [
+            "Olheiras",
+            "Celulites",
+            "Estrias"
+          ]
+        },
+        {
+          "id": "corrente-russa-tonificacao-muscular",
+          "titulo": "Corrente russa – Tonificação muscular",
+          "chamada": "Mais firmeza, força e definição muscular!",
+          "descricao": "Tecnologia de eletroestimulação que promove contrações musculares, auxiliando no fortalecimento e na tonificação dos músculos, complementando seus cuidados corporais.",
+          "lista": []
+        },
+        {
+          "id": "drenagem-linfatica",
+          "titulo": "Drenagem linfática",
+          "chamada": "Menos inchaço, mais leveza e bem-estar!",
+          "descricao": "Técnica de massagem que estimula o sistema linfático, auxilia na redução da retenção de líquidos e proporciona uma deliciosa sensação de leveza.",
+          "lista": []
+        },
+        {
+          "id": "drenagem-pos-operatoria",
+          "titulo": "Drenagem pós-operatória",
+          "chamada": "Sua recuperação merece um cuidado especial!",
+          "descricao": "Tratamento especializado que auxilia na redução de edemas e desconfortos, favorecendo uma recuperação mais confortável após cirurgias, conforme liberação médica.",
+          "lista": []
+        },
+        {
+          "id": "secagem-de-vasinhos",
+          "titulo": "Secagem de vasinhos",
+          "chamada": "Mais confiança para mostrar suas pernas!",
+          "descricao": "Tratamento que busca suavizar pequenos vasinhos superficiais, proporcionando uma aparência mais uniforme à pele.",
+          "lista": []
+        }
+      ]
+    },
+    {
+      "nome": "Capilar e depilação",
+      "resumo": "Mesoterapia capilar e depilação a laser.",
+      "servicos": [
+        {
+          "id": "mesoterapia-capilar",
+          "titulo": "Mesoterapia capilar",
+          "chamada": "Recupere a confiança e valorize seus cabelos!",
+          "descricao": "Tratamento com ativos selecionados de forma personalizada, que auxilia no controle da queda capilar, no fortalecimento dos fios e no estímulo ao crescimento saudável.",
+          "lista": []
+        },
+        {
+          "id": "depilacao-a-laser",
+          "titulo": "Depilação a laser",
+          "chamada": "Liberte-se da rotina de depilação convencional!",
+          "descricao": "Tecnologia que promove a redução prolongada dos pelos, auxilia na melhora da foliculite e proporciona mais praticidade, conforto e liberdade no seu dia a dia.",
+          "lista": []
+        }
+      ]
+    }
+  ]
+}
